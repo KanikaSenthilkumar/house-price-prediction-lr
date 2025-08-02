@@ -1,0 +1,12 @@
+# Ignore virtual environments
+mineenv/
+venv/
+.env/
+
+# Ignore OS and IDE files
+__pycache__/
+*.pyc
+.DS_Store
+
+# Ignore Jupyter checkpoints (if using notebooks)
+.ipynb_checkpoints/
